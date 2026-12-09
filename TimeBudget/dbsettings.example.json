@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "TimeBudgetDb": "Server=localhost;Port=3306;Database=timebudget_db;User ID=timebudget_app;Password=CHANGE_ME;Character Set=utf8mb4;UseAffectedRows=false;"
+  }
+}
